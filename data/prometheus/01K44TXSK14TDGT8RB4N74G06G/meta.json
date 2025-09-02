@@ -1,0 +1,17 @@
+{
+	"ulid": "01K44TXSK14TDGT8RB4N74G06G",
+	"minTime": 1756792814815,
+	"maxTime": 1756800000000,
+	"stats": {
+		"numSamples": 11684,
+		"numSeries": 46,
+		"numChunks": 93
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01K44TXSK14TDGT8RB4N74G06G"
+		]
+	},
+	"version": 1
+}

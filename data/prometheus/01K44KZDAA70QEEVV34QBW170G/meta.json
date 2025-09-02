@@ -1,0 +1,17 @@
+{
+	"ulid": "01K44KZDAA70QEEVV34QBW170G",
+	"minTime": 1756785637266,
+	"maxTime": 1756792800000,
+	"stats": {
+		"numSamples": 17388,
+		"numSeries": 46,
+		"numChunks": 140
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01K44KZDAA70QEEVV34QBW170G"
+		]
+	},
+	"version": 1
+}
